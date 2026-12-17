@@ -59,6 +59,16 @@ class ComponentWinCountry {
 
 
 
+		console.log( objData );
+
+
+
+
+
+
+
+
+
 
 
 /*
@@ -306,6 +316,8 @@ class ComponentWinCountry {
 
 			{ win: 'countries' 	, cat: 'select' 	, key: 'part' 		, clc: '' 	, arr: [] 			, },
 			{ win: 'countries' 	, cat: 'select' 	, key: 'symbol' 	, clc: '' 	, arr: [] 			, },
+			
+			//{ win: 'countries' 	, cat: 'select' 	, key: 'other' 		, clc: '' 	, arr: [] 			, },
 
 
 		];

@@ -40,6 +40,32 @@ class LoadDependences {
 				document.head.append( script );
 			}
 
+
+			// массиви-списки меню для select option // so
+			if ( k.so ) {
+				let script = document.createElement( 'script' );
+				script.src = `list/select-option/${ k.so }.js`;
+				script.setAttribute( 'defer', '' );
+				//divList.append( script ); 	// divList = <div id="divList">
+				document.head.append( script );
+			}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /*
 			// сервіси 
 			if ( k.service ) {
