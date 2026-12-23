@@ -59,7 +59,27 @@ class ComponentWinCountry {
 
 
 
-		console.log( objData );
+		//console.log( objData );
+
+		if ( objData.old_country ) {
+
+			//console.log( objData.genre );
+			arrSelected = arrSelected.filter( k => {
+
+				if ( k.geo && k.geo[ objData.old_country ] )
+					return true;
+			});
+		}
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -314,9 +334,15 @@ class ComponentWinCountry {
 
 		const arrFilter = [
 
-			{ win: 'countries' 	, cat: 'select' 	, key: 'part' 		, clc: '' 	, arr: [] 			, },
-			{ win: 'countries' 	, cat: 'select' 	, key: 'symbol' 	, clc: '' 	, arr: [] 			, },
+			{ win: 'countries' 	, cat: 'select' 	, key: 'part' 			, clc: '' 	, arr: [] 			, },
+			{ win: 'countries' 	, cat: 'select' 	, key: 'symbol' 		, clc: '' 	, arr: [] 			, },
 			
+			{ win: 'countries' 	, cat: 'select' 	, key: 'old_country' 	, clc: '' 	, arr: [] 			, },
+
+
+
+
+
 			//{ win: 'countries' 	, cat: 'select' 	, key: 'other' 		, clc: '' 	, arr: [] 			, },
 
 

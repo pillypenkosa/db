@@ -449,6 +449,35 @@ class ComponentFilter {
 							</select>`;
 						}
 
+
+
+
+
+
+
+						if ( k.key == 'old_country' ) {
+
+							let htmlOption = '';
+					 		let color = '';
+
+
+							arrOldCountry.forEach( k_old_country => {
+
+								let attrSelected = '';
+
+								if ( k_old_country.id == Router.urlGET.old_country ) {
+									attrSelected 	= `selected`;
+					 				color 			= `class="color"`;
+								}
+
+								htmlOption += `<option value="${ k_old_country.id }" ${ attrSelected }>${ k_old_country.ua }</option>`;
+							});
+
+							html += `<select ${ color } onchange="${ this.name }.changeOldCountry( this )">
+								<option value="all">- Неіснуючі країни ---</option>
+								${ htmlOption }
+							</select>`;
+						}
 					}
 				}
 
@@ -702,6 +731,44 @@ class ComponentFilter {
 			{ k: 'set', v: val, },
 		]);
 	}
+
+
+
+
+
+
+
+
+
+
+	static changeOldCountry( elem ) { 
+		const fooName = this.name + '.changeOldCountry()'; 
+ 
+		//console.log( 'fooName: ', fooName ); 
+		//console.log( 'elem: ', elem ); 
+
+		let val = elem.value;
+
+
+
+		if ( val == 'all' )
+			elem.style.color = '#000';
+
+		else
+			elem.style.color = '#f00';
+
+
+		//Router.urlGET = {}; 
+		delete( Router.urlGET.id ); 
+		
+		Router.link([
+			{ k: 'old_country', v: val, },
+		]);
+	}
+
+
+
+
 
 
 

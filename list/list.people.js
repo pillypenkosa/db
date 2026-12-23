@@ -13097,7 +13097,7 @@ let arrPeople = [
 	id: 'clint_eastwood_31051930', 
 	name: { n: 'Clint', s: 'Eastwood', },
 	sex: 1,
-	life: { bd: 31, bm: 5, by: 1930, },
+	life: { bd: 31, bm: 5, by: 1930, dd: 22, dm: 12, dy: 2026, },
 	img: [ 1, 1 ],
 	country: { usa: 1, },
 	hash: { movie: 1, movie_actor: 1, },

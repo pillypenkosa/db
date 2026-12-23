@@ -14,10 +14,30 @@ const arrWorldPart = [
 
 
 
-
 let objWorldPart = {};
 arrWorldPart.forEach( k => {
 	objWorldPart[ k.id ] = k;
+});
+
+
+
+
+
+
+
+const arrOldCountry = [
+
+	{ id: 'snd' 		, ua: 'СНД' 				, en: 'SND' 			, },
+	{ id: 'ussr' 		, ua: 'СРСР' 				, en: 'USSR' 			, },
+	{ id: 'yug' 		, ua: 'Югославія' 			, en: 'Yugoslavia' 		, },
+
+];
+
+
+
+let objOldCountry = {};
+arrOldCountry.forEach( k => {
+	objOldCountry[ k.id ] = k;
 });
 
 
@@ -135,7 +155,7 @@ not_exist - не существует
 {
 	id: 'aze',
 	title: { ua: 'Азербайджан', en: 'Azerbaijan', },
-	geo: { capital: 'baku', part: 'eurasia', },
+	geo: { capital: 'baku', part: 'eurasia', snd: 1, },
 	code: { iso: '031', iso2: 'az', iso3: 'AZE', ean: '476', phone: '+994', },
 	internet: { wiki_ua: '%D0%90%D0%B7%D0%B5%D1%80%D0%B1%D0%B0%D0%B9%D0%B4%D0%B6%D0%B0%D0%BD', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
@@ -143,6 +163,16 @@ not_exist - не существует
 	area: 86600,
 	symbol: { 
 		coa: { circle: 1, },
+		flag: { _1x2: 1, }, 
+	},
+},
+{
+	id: 'aze_ssr',
+	title: { ua: 'Азербайджанська РСР', en: 'Azerbaijan SSR', },
+	geo: { capital: 'baku', part: 'eurasia', ussr: 1, },
+	internet: { wiki_ua: '%D0%90%D0%B7%D0%B5%D1%80%D0%B1%D0%B0%D0%B9%D0%B4%D0%B6%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%A0%D0%B0%D0%B4%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%A1%D0%BE%D1%86%D1%96%D0%B0%D0%BB%D1%96%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D0%BA%D0%B0', },
+	symbol: { 
+		coa: { wreath: 1, star: 1, },
 		flag: { _1x2: 1, }, 
 	},
 },
@@ -217,6 +247,10 @@ not_exist - не существует
 	code: { iso: '', iso2: 'bb', iso3: 'BRB', ean: '', phone: '+1-246', },
 	internet: { wiki_ua: '%D0%91%D0%B0%D1%80%D0%B1%D0%B0%D0%B4%D0%BE%D1%81', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
+	symbol: { 
+		coa: { side2: 1, },
+		flag: { _2x3: 1, }, 
+	},
 },
 {
 	id: 'bgd',
@@ -241,6 +275,10 @@ not_exist - не существует
 	code: { iso: '084', iso2: 'bz', iso3: 'BLZ', ean: '', phone: '+501', },
 	internet: { wiki_ua: '%D0%91%D0%B5%D0%BB%D1%96%D0%B7', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
+	symbol: { 
+		coa: { side2: 1, wreath: 1, circle: 1, },
+		flag: { _2x3: 1, }, 
+	},
 },
 {
 	id: 'bel', 
@@ -267,12 +305,22 @@ not_exist - не существует
 {
 	id: 'blr', 
 	title: { ua: 'Білорусь', en: 'Belarus', },
-	geo: { capital: 'minsk', part: 'europe', },
+	geo: { capital: 'minsk', part: 'europe', snd: 1, },
 	code: { iso: '112', iso2: 'by', iso3: 'BLR', ean: '481', phone: '+375', },
 	internet: { wiki_ua: '%D0%91%D1%96%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%8C', },
 	independence_day: { dm: '0307', descr: '', note: '', wiki_ua: '', },
 	population: { count: 9475600, year: 2019, },
 	area: 207600,
+	symbol: { 
+		coa: { wreath: 1, star: 1, }, // wreath - венок 
+		flag: { _1x2: 1, }, 
+	},
+},
+{
+	id: 'blr_ssr', 
+	title: { ua: 'Білоруська РСР', en: 'Belarus SSR', },
+	geo: { capital: 'minsk', part: 'europe', ussr: 1, },
+	internet: { wiki_ua: '%D0%91%D1%96%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%8C%D0%BA%D0%B0_%D0%A0%D0%B0%D0%B4%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%A1%D0%BE%D1%86%D1%96%D0%B0%D0%BB%D1%96%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D0%BA%D0%B0', },
 	symbol: { 
 		coa: { wreath: 1, star: 1, }, // wreath - венок 
 		flag: { _1x2: 1, }, 
@@ -301,7 +349,7 @@ not_exist - не существует
 {
 	id: 'bih', yug: 1,
 	title: { ua: 'Боснія і Герцеговина', en: 'Bosnia and Herzegovina', },
-	geo: { capital: 'sarajevo', part: 'europe', },
+	geo: { capital: 'sarajevo', part: 'europe', yug: 1, },
 	code: { iso: '070', iso2: 'ba', iso3: 'BIH', ean: '387', phone: '+387', },
 	internet: { wiki_ua: '%D0%91%D0%BE%D1%81%D0%BD%D1%96%D1%8F_%D1%96_%D0%93%D0%B5%D1%80%D1%86%D0%B5%D0%B3%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
@@ -393,12 +441,22 @@ not_exist - не существует
 {
 	id: 'arm',
 	title: { ua: 'Вірменія', en: 'Armenia', },
-	geo: { capital: 'yerevan', part: 'asia', },
+	geo: { capital: 'yerevan', part: 'asia', snd: 1, },
 	code: { iso: '051', iso2: 'am', iso3: 'ARM', ean: '485', phone: '+374', },
 	internet: { wiki_ua: '%D0%92%D1%96%D1%80%D0%BC%D0%B5%D0%BD%D1%96%D1%8F', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
 	population: { count: 3009800, year: 2022, },
 	area: 29800,
+},
+{
+	id: 'arm_ssr', 
+	title: { ua: 'Вірменька РСР', en: 'Armenia SSR', },
+	geo: { capital: 'yerevan', part: 'europe', ussr: 1, },
+	internet: { wiki_ua: '%D0%92%D1%96%D1%80%D0%BC%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%A0%D0%B0%D0%B4%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%A1%D0%BE%D1%86%D1%96%D0%B0%D0%BB%D1%96%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D0%BA%D0%B0', },
+	symbol: { 
+		coa: { wreath: 1, star: 1, circle: 1, }, // wreath - венок 
+		flag: { _1x2: 1, }, 
+	},
 },
 {
 	id: 'gab',
@@ -415,6 +473,10 @@ not_exist - не существует
 	code: { iso: '', iso2: 'ht', iso3: 'HTI', ean: '', phone: '+509', },
 	internet: { wiki_ua: '%D0%93%D0%B0%D1%97%D1%82%D1%96', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
+	symbol: { 
+		coa: { side2: 1, },
+		flag: { _3x5: 1, }, 
+	},
 },
 {
 	id: 'gmb',
@@ -447,6 +509,10 @@ not_exist - не существует
 	code: { iso: '320', iso2: 'gt', iso3: 'GTM', ean: '740', phone: '+502', },
 	internet: { wiki_ua: '%D0%93%D0%B2%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D0%BB%D0%B0', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
+	symbol: { 
+		coa: { wreath: 1, },
+		flag: { _5x8: 1, }, 
+	},
 },
 {
 	id: 'gin',
@@ -483,6 +549,10 @@ not_exist - не существует
 	code: { iso: '', iso2: 'hn', iso3: 'HND', ean: '742', phone: '+504', },
 	internet: { wiki_ua: '%D0%93%D0%BE%D0%BD%D0%B4%D1%83%D1%80%D0%B0%D1%81', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
+	symbol: { 
+		coa: { wreath: 1, },
+		flag: { _1x2: 1, }, 
+	},
 },
 {
 	id: 'hkg',
@@ -519,7 +589,7 @@ not_exist - не существует
 {
 	id: 'geo', 
 	title: { ua: 'Грузія', en: 'Georgia', },
-	geo: { capital: 'tbilisi', part: 'europe', },
+	geo: { capital: 'tbilisi', part: 'europe', snd: 1, },
 	code: { iso: '268', iso2: 'ge', iso3: 'GEO', ean: '486', phone: '+995', },
 	internet: { wiki_ua: '%D0%93%D1%80%D1%83%D0%B7%D1%96%D1%8F', },	
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
@@ -528,6 +598,16 @@ not_exist - не существует
 	symbol: { 
 		coa: { side2: 1, },
 		flag: { _2x3: 1, }, 
+	},
+},
+{
+	id: 'geo_ssr', 
+	title: { ua: 'Грузинська РСР', en: 'Georgia SSR', },
+	geo: { capital: 'tbilisi', part: 'europe', ussr: 1, },
+	internet: { wiki_ua: '%D0%93%D1%80%D1%83%D0%B7%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%A0%D0%B0%D0%B4%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%A1%D0%BE%D1%86%D1%96%D0%B0%D0%BB%D1%96%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D0%BA%D0%B0', },
+	symbol: { 
+		coa: { circle: 1, star: 1, }, // wreath - венок 
+		flag: { _1x2: 1, }, 
 	},
 },
 {
@@ -559,6 +639,10 @@ not_exist - не существует
 	code: { iso: '212', iso2: 'dm', iso3: 'DMA', ean: '', phone: '+1767', },
 	internet: { wiki_ua: '%D0%94%D0%BE%D0%BC%D1%96%D0%BD%D1%96%D0%BA%D0%B0', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
+	symbol: { 
+		coa: { side2: 1, bird: 1, },
+		flag: { _1x2: 1, },
+	},
 },
 {
 	id: 'ecu',
@@ -592,8 +676,8 @@ not_exist - не существует
 },
 {
 	id: 'est', 
-	title: { ua: 'Естонія', en: 'Estonia', },
-	geo: { capital: 'tallinn', part: 'europe', },
+	title: { ua: 'Естонія', en: '', },
+	geo: { capital: 'tallinn', part: 'europe', snd: 1, },
 	code: { iso: '233', iso2: 'ee', iso3: 'EST', ean: '474', phone: '+372', },
 	internet: { wiki_ua: '%D0%95%D1%81%D1%82%D0%BE%D0%BD%D1%96%D1%8F', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
@@ -602,6 +686,16 @@ not_exist - не существует
 	symbol: { 
 		coa: 1, 
 		flag: { _7x11: 1, }, 
+	},
+},
+{
+	id: 'est_ssr',
+	title: { ua: 'Естонська РСР', en: 'Estonia SSR', },
+	geo: { capital: 'tallinn', part: 'europe', ussr: 1, },
+	internet: { wiki_ua: '%D0%95%D1%81%D1%82%D0%BE%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%A0%D0%B0%D0%B4%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%A1%D0%BE%D1%86%D1%96%D0%B0%D0%BB%D1%96%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D0%BA%D0%B0', },
+	symbol: { 
+		coa: { wreath: 1, star: 1, },
+		flag: { _1x2: 1, }, 
 	},
 },
 {
@@ -757,13 +851,23 @@ not_exist - не существует
 {
 	id: 'kaz',
 	title: { ua: 'Казахстан', en: 'Kazakhstan', },
-	geo: { capital: 'nur_sultan', part: 'asia', },
+	geo: { capital: 'nur_sultan', part: 'asia', snd: 1, },
 	code: { iso: '398', iso2: 'kz', iso3: 'KAZ', ean: '487', phone: '+7', },
 	internet: { wiki_ua: '%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
 	population: { count: 18690115, year: 2020, },
 	area: 2724900,
 	note: 'Телефонный код как в России',
+},
+{
+	id: 'kaz_ssr', 
+	title: { ua: 'Казахська РСР', en: 'Kazakhstan SSR', },
+	geo: { capital: 'alma_ata', part: 'asia', ussr: 1, },
+	internet: { wiki_ua: '%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%8C%D0%BA%D0%B0_%D0%A0%D0%B0%D0%B4%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%A1%D0%BE%D1%86%D1%96%D0%B0%D0%BB%D1%96%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D0%BA%D0%B0', },
+	symbol: { 
+		coa: { wreath: 1, star: 1, }, // wreath - венок 
+		flag: { _1x2: 1, }, 
+	},
 },
 {
 	id: 'khm',
@@ -814,12 +918,22 @@ not_exist - не существует
 {
 	id: 'kgz',
 	title: { ua: 'Киргизстан', en: 'Kyrgyzstan', },
-	geo: { capital: 'bishkek', part: 'asia', },
+	geo: { capital: 'bishkek', part: 'asia', snd: 1, },
 	code: { iso: '417', iso2: 'kg', iso3: 'KGZ', ean: '470', phone: '+996', },
 	internet: { wiki_ua: '%D0%9A%D0%B8%D1%80%D0%B3%D0%B8%D0%B7%D1%81%D1%82%D0%B0%D0%BD', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
 	population: { count: 4753003, year: 2000, },
 	area: 198500,
+},
+{
+	id: 'kgz_ssr', 
+	title: { ua: 'Киргизька РСР', en: 'Kyrgyzstan SSR', },
+	geo: { capital: 'frunze', part: 'asia', ussr: 1, },
+	internet: { wiki_ua: '%D0%9A%D0%B8%D1%80%D0%B3%D0%B8%D0%B7%D1%8C%D0%BA%D0%B0_%D0%A0%D0%B0%D0%B4%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%A1%D0%BE%D1%86%D1%96%D0%B0%D0%BB%D1%96%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D0%BA%D0%B0', },
+	symbol: { 
+		coa: { wreath: 1, star: 1, }, // wreath - венок 
+		flag: { _1x2: 1, }, 
+	},
 },
 {
 	id: 'chn',
@@ -880,6 +994,10 @@ not_exist - не существует
 	code: { iso: '188', iso2: 'cr', iso3: 'CRI', ean: '744', phone: '+506', },
 	internet: { wiki_ua: '%D0%9A%D0%BE%D1%81%D1%82%D0%B0-%D0%A0%D0%B8%D0%BA%D0%B0', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
+	symbol: { 
+		coa: { wreath: 1, },
+		flag: { _3x5: 1, }, 
+	},
 },
 {
 	id: 'civ',
@@ -899,8 +1017,7 @@ not_exist - не существует
 	population: { count: 11239004, year: 2015, },
 	area: 110861,
 	symbol: { 
-		//coa: { shield: 1, },
-		coa: {},
+		coa: { shield: 1, wreath: 1, },
 		flag: { _1x2: 1, }, 
 	},
 },
@@ -923,7 +1040,7 @@ not_exist - не существует
 {
 	id: 'lva', 
 	title: { ua: 'Латвія', en: 'Latvia', },
-	geo: { capital: 'riga', part: 'europe', },
+	geo: { capital: 'riga', part: 'europe', snd: 1, },
 	code: { iso: '428', iso2: 'lv', iso3: 'LVA', ean: '475', phone: '+371', },
 	internet: { wiki_ua: '%D0%9B%D0%B0%D1%82%D0%B2%D1%96%D1%8F', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
@@ -931,6 +1048,16 @@ not_exist - не существует
 	area: 64589,
 	symbol: { 
 		coa: { side2: 1, },
+		flag: { _1x2: 1, }, 
+	},
+},
+{
+	id: 'lva_ssr', 
+	title: { ua: 'Латвійська РСР', en: 'Latvia SSR', },
+	geo: { capital: 'riga', part: 'europe', ussr: 1, },
+	internet: { wiki_ua: '%D0%9B%D0%B0%D1%82%D0%B2%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%B0_%D0%A0%D0%B0%D0%B4%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%A1%D0%BE%D1%86%D1%96%D0%B0%D0%BB%D1%96%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D0%BA%D0%B0', },
+	symbol: { 
+		coa: { wreath: 1, star: 1, }, // wreath - венок 
 		flag: { _1x2: 1, }, 
 	},
 },
@@ -945,7 +1072,7 @@ not_exist - не существует
 {
 	id: 'ltu', 
 	title: { ua: 'Литва', en: 'Lithuania', },
-	geo: { capital: 'vilnius', part: 'europe', },
+	geo: { capital: 'vilnius', part: 'europe', snd: 1, },
 	code: { iso: '440', iso2: 'lt', iso3: 'LTU', ean: '477', phone: '+370', },
 	internet: { wiki_ua: '%D0%9B%D0%B8%D1%82%D0%B2%D0%B0', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
@@ -954,6 +1081,16 @@ not_exist - не существует
 	symbol: { 
 		coa: { shield: 1, },
 		flag: { _3x5: 1, }, 
+	},
+},
+{
+	id: 'ltu_ssr', 
+	title: { ua: 'Литовська РСР', en: 'Lithuania SSR', },
+	geo: { capital: 'vilnius', part: 'europe', ussr: 1, },
+	internet: { wiki_ua: '%D0%9B%D0%B8%D1%82%D0%BE%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%A0%D0%B0%D0%B4%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%A1%D0%BE%D1%86%D1%96%D0%B0%D0%BB%D1%96%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D0%BA%D0%B0', },
+	symbol: { 
+		coa: { wreath: 1, star: 1, }, // wreath - венок 
+		flag: { _1x2: 1, }, 
 	},
 },
 {
@@ -1099,7 +1236,7 @@ not_exist - не существует
 {
 	id: 'mda', 
 	title: { ua: 'Молдова', en: 'Moldova', },
-	geo: { capital: 'сhisinau', part: 'europe', },
+	geo: { capital: 'сhisinau', part: 'europe', snd: 1, },
 	code: { iso: '498', iso2: 'md', iso3: 'MDA', ean: '484', phone: '+373', },
 	internet: { wiki_ua: '%D0%9C%D0%BE%D0%BB%D0%B4%D0%BE%D0%B2%D0%B0', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
@@ -1107,6 +1244,16 @@ not_exist - не существует
 	area: 33843,
 	symbol: { 
 		coa: { bird: 1, },
+		flag: { _1x2: 1, }, 
+	},
+},
+{
+	id: 'mda_ssr', 
+	title: { ua: 'Молдавська РСР', en: 'Moldova SSR', },
+	geo: { capital: 'сhisinau', part: 'europe', ussr: 1, },
+	internet: { wiki_ua: '%D0%9C%D0%BE%D0%BB%D0%B4%D0%B0%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%A0%D0%B0%D0%B4%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%A1%D0%BE%D1%86%D1%96%D0%B0%D0%BB%D1%96%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D0%BA%D0%B0', },
+	symbol: { 
+		coa: { wreath: 1, star: 1, }, // wreath - венок 
 		flag: { _1x2: 1, }, 
 	},
 },
@@ -1200,6 +1347,10 @@ not_exist - не существует
 	code: { iso: '558', iso2: 'ni', iso3: 'NIC', ean: '743', phone: '+505', },
 	internet: { wiki_ua: '%D0%9D%D1%96%D0%BA%D0%B0%D1%80%D0%B0%D0%B3%D1%83%D0%B0', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
+	symbol: { 
+		coa: { circle: 1, },
+		flag: { _3x5: 1, }, 
+	},
 },
 {
 	id: 'deu', 
@@ -1356,7 +1507,7 @@ not_exist - не существует
 {
 	id: 'mkd', yug: 1,
 	title: { ua: 'Північна Македонія', en: 'Macedonia', },
-	geo: { capital: 'skopje', part: 'europe', },
+	geo: { capital: 'skopje', part: 'europe', yug: 1, },
 	code: { iso: '807', iso2: 'mk', iso3: 'MKD', ean: '531', phone: '+389', },
 	internet: { wiki_ua: '%D0%9F%D1%96%D0%B2%D0%BD%D1%96%D1%87%D0%BD%D0%B0_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%96%D1%8F', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
@@ -1400,16 +1551,34 @@ not_exist - не существует
 	code: { iso: '630', iso2: 'pr', iso3: 'PRI', ean: '', phone: '+1(787), 1(939)', },
 	internet: { wiki_ua: '%D0%9F%D1%83%D0%B5%D1%80%D1%82%D0%BE-%D0%A0%D0%B8%D0%BA%D0%BE', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
+	symbol: { 
+		coa: { crown_shield: 1, },
+		flag: { _2x3: 1, }, 
+	},
 },
 {
 	id: 'rus',
 	title: { ua: 'Росія', en: 'Russia', },
-	geo: { capital: 'moscow', part: 'eurasia', },
+	geo: { capital: 'moscow', part: 'eurasia', snd: 1, },
 	code: { iso: '643', iso2: 'ru', iso3: 'RUS', ean: '460-469', phone: '+7', },
 	internet: { wiki_ua: '%D0%A0%D0%BE%D1%81%D1%96%D1%8F', },
 	independence_day: { dm: '1206', descr: 'state', wiki_ua: '', },
 	population: { count: 142998511, year: 2020, },
 	area: 17098246,
+	symbol: { 
+		coa: { bird: 1, },
+		flag: { _2x3: 1, }, 
+	},
+},
+{
+	id: 'rus_ssr',
+	title: { ua: 'Російська РФСР', en: 'Russia SSR', },
+	geo: { capital: 'moscow', part: 'eurasia', ussr: 1, },
+	internet: { wiki_ua: '%D0%A0%D0%BE%D1%81%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%B0_%D0%A0%D0%B0%D0%B4%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0_%D0%A1%D0%BE%D1%86%D1%96%D0%B0%D0%BB%D1%96%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D0%BA%D0%B0', },
+	symbol: { 
+		coa: { wreath: 1, star: 1, },
+		flag: { _1x2: 1, }, 
+	},
 },
 {
 	id: 'rwa',
@@ -1444,6 +1613,10 @@ not_exist - не существует
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
 	population: { count: 6141350, year: 2015, },
 	area: 21040,
+	symbol: { 
+		coa: { circle: 1, wreath: 1, },
+		flag: { _3x5: 1, }, 
+	},
 },
 {
 	id: 'wsm',
@@ -1486,7 +1659,7 @@ not_exist - не существует
 {
 	id: 'srb', yug: 1,
 	title: { ua: 'Сербія', en: 'Serbia', },
-	geo: { capital: 'belgrade', part: 'europe', },
+	geo: { capital: 'belgrade', part: 'europe', yug: 1, },
 	code: { iso: '688', iso2: 'rs', iso3: 'SRB', ean: '', phone: '+381', },
 	internet: { wiki_ua: '%D0%A1%D0%B5%D1%80%D0%B1%D1%96%D1%8F', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
@@ -1530,7 +1703,7 @@ not_exist - не существует
 {
 	id: 'svn', yug: 1,
 	title: { ua: 'Словенія', en: 'Slovenia', },
-	geo: { capital: 'lublyana', part: 'europe', },
+	geo: { capital: 'lublyana', part: 'europe', yug: 1, },
 	code: { iso: '705', iso2: 'si', iso3: 'SVN', ean: '383', phone: '', },
 	internet: { wiki_ua: '%D0%A1%D0%BB%D0%BE%D0%B2%D0%B5%D0%BD%D1%96%D1%8F', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
@@ -1578,12 +1751,16 @@ not_exist - не существует
 {
 	id: 'sur',
 	title: { ua: 'Суринам', en: 'Suriname', },
-	geo: { capital: 'paramaribo', part: 'amer_n', },
+	geo: { capital: 'paramaribo', part: 'amer_s', },
 	code: { iso: '740', iso2: 'sr', iso3: 'SUR', ean: '', phone: '+597', },
 	internet: { wiki_ua: '%D0%A1%D1%83%D1%80%D0%B8%D0%BD%D0%B0%D0%BC', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
 	population: { count: 585824, year: 2016, },
 	area: 163820,
+	symbol: { 
+		coa: { side2: 1, },
+		flag: { _2x3: 1, }, 
+	},
 },
 {
 	id: 'sle',
@@ -1598,10 +1775,20 @@ not_exist - не существует
 {
 	id: 'tjk',
 	title: { ua: 'Таджикистан', en: 'Tajikistan', },
-	geo: { capital: 'dushanbe', part: 'asia', },
+	geo: { capital: 'dushanbe', part: 'asia', snd: 1, },
 	code: { iso: '762', iso2: 'tj', iso3: 'TJK', ean: '488', phone: '+992', },
 	internet: { wiki_ua: '%D0%A2%D0%B0%D0%B4%D0%B6%D0%B8%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
+},
+{
+	id: 'tjk_ssr',
+	title: { ua: 'Таджикська РСР', en: 'Tajikistan SSR', },
+	geo: { capital: 'dushanbe', part: 'asia', ussr: 1, },
+	internet: { wiki_ua: '%D0%A2%D0%B0%D0%B4%D0%B6%D0%B8%D1%86%D1%8C%D0%BA%D0%B0_%D0%A0%D0%B0%D0%B4%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%A1%D0%BE%D1%86%D1%96%D0%B0%D0%BB%D1%96%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D0%BA%D0%B0', },
+	symbol: { 
+		coa: { wreath: 1, star: 1, },
+		flag: { _1x2: 1, }, 
+	},
 },
 {
 	id: 'tha',
@@ -1684,12 +1871,22 @@ not_exist - не существует
 {
 	id: 'tkm',
 	title: { ua: 'Туркменістан', en: 'Turkmenistan', },
-	geo: { capital: 'ashgabat', part: 'asia', },
+	geo: { capital: 'ashgabat', part: 'asia', snd: 1, },
 	code: { iso: '795', iso2: 'tm', iso3: 'TKM', ean: '483', phone: '+993', },
 	internet: { wiki_ua: '%D0%A2%D1%83%D1%80%D0%BA%D0%BC%D0%B5%D0%BD%D1%96%D1%81%D1%82%D0%B0%D0%BD', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
 	population: { count: 5942000, year: 2019, },
 	area: 488100,
+},
+{
+	id: 'tkm_ssr',
+	title: { ua: 'Туркменська РСР', en: 'Turkmenistan SSR', },
+	geo: { capital: '', part: 'asia', ussr: 1, },
+	internet: { wiki_ua: '%D0%A2%D1%83%D1%80%D0%BA%D0%BC%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%A0%D0%B0%D0%B4%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%A1%D0%BE%D1%86%D1%96%D0%B0%D0%BB%D1%96%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D0%BA%D0%B0', },
+	symbol: { 
+		coa: { wreath: 1, star: 1, },
+		flag: { _1x2: 1, }, 
+	},
 },
 {
 	id: 'uga',
@@ -1716,15 +1913,25 @@ not_exist - не существует
 {
 	id: 'uzb',
 	title: { ua: 'Узбекистан', en: 'Uzbekistan', },
-	geo: { capital: 'tashkent', part: 'asia', },
+	geo: { capital: 'tashkent', part: 'asia', snd: 1, },
 	code: { iso: '860', iso2: 'uz', iso3: 'UZB', ean: '478', phone: '+998', },
 	internet: { wiki_ua: '%D0%A3%D0%B7%D0%B1%D0%B5%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
 },
 {
+	id: 'uzb_ssr',
+	title: { ua: 'Узбецька РСР', en: 'Uzbekistan SSR', },
+	geo: { capital: 'tashkent', part: 'asia', ussr: 1, },
+	internet: { wiki_ua: '%D0%A3%D0%B7%D0%B1%D0%B5%D1%86%D1%8C%D0%BA%D0%B0_%D0%A0%D0%B0%D0%B4%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%A1%D0%BE%D1%86%D1%96%D0%B0%D0%BB%D1%96%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D0%BA%D0%B0', },
+	symbol: { 
+		coa: { wreath: 1, star: 1, },
+		flag: { _1x2: 1, }, 
+	},
+},
+{
 	id: 'ukr', 
 	title: { ua: 'Україна', en: 'Ukraine', },
-	geo: { capital: 'kyiv', part: 'europe', }, 
+	geo: { capital: 'kyiv', part: 'europe', snd: 1, }, 
 	code: { iso: '804', iso2: 'ua', iso3: 'UKR', ean: '482', phone: '+380', },
 	internet: { wiki_ua: '%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0', },
 	independence_day: '2408',
@@ -1733,6 +1940,16 @@ not_exist - не существует
 	symbol: { 
 		coa: { side2: 1, },
 		flag: { _2x3: 1, }, 
+	},
+},
+{
+	id: 'ukr_ssr',
+	title: { ua: 'Українська РСР', en: 'Ukraine SSR', },
+	geo: { capital: 'kyiv', part: 'europe', ussr: 1, },
+	internet: { wiki_ua: '%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%A0%D0%B0%D0%B4%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%A1%D0%BE%D1%86%D1%96%D0%B0%D0%BB%D1%96%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D0%BA%D0%B0', },
+	symbol: { 
+		coa: { wreath: 1, star: 1, },
+		flag: { _1x2: 1, }, 
 	},
 },
 {
@@ -1790,7 +2007,7 @@ not_exist - не существует
 {
 	id: 'hrv', yug: 1, 
 	title: { ua: 'Хорватія', en: 'Croatia', },
-	geo: { capital: 'zagreb', part: 'europe', },
+	geo: { capital: 'zagreb', part: 'europe', yug: 1, },
 	code: { iso: '191', iso2: 'hr', iso3: 'HRV', ean: '385', phone: '+385', },
 	internet: { wiki_ua: '%D0%A5%D0%BE%D1%80%D0%B2%D0%B0%D1%82%D1%96%D1%8F', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
@@ -1844,7 +2061,7 @@ not_exist - не существует
 {
 	id: 'mne', yug: 1,
 	title: { ua: 'Чорногорія', en: 'Montenegro', },
-	geo: { capital: 'podgorica', part: 'europe', },
+	geo: { capital: 'podgorica', part: 'europe', yug: 1, },
 	code: { iso: '499', iso2: 'me', iso3: 'MNE', ean: '', phone: '+382', },
 	internet: { wiki_ua: '%D0%A7%D0%BE%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%96%D1%8F', },
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
@@ -1900,6 +2117,10 @@ not_exist - не существует
 	independence_day: { dm: '', descr: '', note: '', wiki_ua: '', },
 	population: { count: 2651000, year: 2005, },
 	area: 11500,
+	symbol: { 
+		coa: { side2: 1, },
+		flag: { _1x2: 1, }, 
+	},
 },
 {
 	id: 'jpn',
@@ -1922,6 +2143,10 @@ not_exist - не существует
 
 
 // неіснуючі держави
+
+
+
+
 
 {
 	id: 'bur',
@@ -1948,7 +2173,7 @@ not_exist - не существует
 {
 	id: 'sun',
 	title: { ua: 'СРСР', en: 'USSR', },
-	geo: { capital: 'moscow', part: 'eurasia', },
+	geo: { capital: 'moscow', part: 'eurasia', ussr: 1, },
 	code: { iso: '810', iso2: 'su', iso3: 'SUN', ean: '', phone: '', },
 	internet: { wiki_ua: '%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D1%81%D0%BE%D1%8E%D0%B7%D0%BD%D0%B8%D1%85_%D1%80%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D0%BA_%D0%A1%D0%A0%D0%A1%D0%A0', },
 	independence_day: { dm: '3012', note: 'Подписание договора об образовании СССР', },

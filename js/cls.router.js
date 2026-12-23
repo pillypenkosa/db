@@ -100,17 +100,18 @@ class Router {
 
 		const objGetParams = {
 
-			win 		: 1,
-			country 	: 1,
-			genre 		: 1,
-			id 			: 1,
-			hash 		: 1,
-			letter 		: 1,
-			part 		: 1,
-			set 		: 1,
-			sex 		: 1,
-			symbol 		: 1,
-			year 		: 1,
+			win 			: 1,
+			country 		: 1,
+			genre 			: 1,
+			id 				: 1,
+			hash 			: 1,
+			letter 			: 1,
+			old_country 	: 1,
+			part 			: 1,
+			set 			: 1,
+			sex 			: 1,
+			symbol 			: 1,
+			year 			: 1,
 
 		};
 
